@@ -1,0 +1,10 @@
+service_type,service,provider,price_egp,billing_period,status,notes
+Domain,el-shaib.com,Instapay,1100,Annual,Active,Renewal price to confirm
+Hosting,Shared Hosting 2 GB,Instapay,99,Monthly,Active,Demo price; verify before use
+Domain,septsaaS.ai.net,Instapay,1100,Annual,Active,Illustrative domain record
+Domain,alaa.net,Instapay,1100,Annual,Active,Illustrative domain record
+Domain,alaa.com,Instapay,750,Annual,Active,Illustrative domain record
+Domain,jgjvk.net,Instapay,1100,Annual,Active,Illustrative domain record
+SaaS,Website Builder,Instapay,,Custom,Quote required,Custom pricing
+Hosting,Cloud Hosting 10 GB,Instapay,350,Monthly,Active,Illustrative plan
+SSL,Wildcard SSL Certificate,Instapay,2200,Annual,Active,Illustrative plan
